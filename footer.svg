@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-label="decorative wave">
+<defs><linearGradient id="a" x1="0" x2="1"><stop offset="0" stop-color="#2ea043" stop-opacity=".15"/><stop offset=".5" stop-color="#39d353" stop-opacity=".55"/><stop offset="1" stop-color="#2ea043" stop-opacity=".15"/></linearGradient>
+<linearGradient id="b" x1="0" x2="1"><stop offset="0" stop-color="#39d353" stop-opacity=".1"/><stop offset="1" stop-color="#0e4429" stop-opacity=".7"/></linearGradient></defs>
+<path fill="url(#b)"><animate attributeName="d" dur="11s" repeatCount="indefinite" values="M0 60 C250 20 450 100 700 60 S1000 30 1200 65 V120 H0Z;M0 70 C250 100 450 25 700 70 S1000 100 1200 55 V120 H0Z;M0 60 C250 20 450 100 700 60 S1000 30 1200 65 V120 H0Z"/></path>
+<path fill="url(#a)"><animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0 85 C300 55 500 110 750 85 S1050 65 1200 90 V120 H0Z;M0 90 C300 110 500 60 750 92 S1050 108 1200 85 V120 H0Z;M0 85 C300 55 500 110 750 85 S1050 65 1200 90 V120 H0Z"/></path>
+</svg>
