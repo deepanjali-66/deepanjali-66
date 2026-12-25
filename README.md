@@ -130,7 +130,7 @@ The cards below read your public activity, so they look empty until then.
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-VISIT%20MY%20SITE-39d353?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=555555)](https://deepanjali-66.github.io/)
 
 <!-- Add LinkedIn when you have the link:
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=555555)](https://www.linkedin.com/in/deep anjali)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=555555)](https://www.linkedin.com/in/deep-anjali-91aa26259)
 -->
 
 <br>
