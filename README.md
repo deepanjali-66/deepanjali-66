@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Deepanjali | Full Stack and Web Developer" width="100%">
+<img src="banner.svg" alt="Deepanjali | Full Stack and Web Developer" width="100%">
 
-<img src="assets/typing.svg" alt="Full Stack Developer. PHP + MySQL + a clean UI. Intern at NIELIT Ropar. I turn ideas into working web apps." height="56">
+<img src="typing.svg" alt="Full Stack Developer. PHP + MySQL + a clean UI. Intern at NIELIT Ropar. I turn ideas into working web apps." height="56">
 
 <br>
 
@@ -130,13 +130,13 @@ The cards below read your public activity, so they look empty until then.
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-VISIT%20MY%20SITE-39d353?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=555555)](https://deepanjali-66.github.io/)
 
 <!-- Add LinkedIn when you have the link:
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=555555)](https://www.linkedin.com/in/YOUR-USERNAME)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=555555)](https://www.linkedin.com/in/deep anjali)
 -->
 
 <br>
 
 *I turn ideas into working web apps* ✨
 
-<img src="assets/footer.svg" alt="" width="100%">
+<img src="footer.svg" alt="" width="100%">
 
 </div>
